@@ -21,4 +21,4 @@ python weapon_roll_battle.py
 
 ## Browser games (GitHub Pages)
 
-The folders `tag`, `tag_3d_backup` (Tag 3D), `obby`, `obby2`, `fighter`, `bike`, `motox`, `tennis`, `pingpong`, `golf` and `catch` are plain HTML/JS games. Open `index.html` for a menu of all of them, or play online via GitHub Pages.
+The folders `tag`, `tag_3d_backup` (Tag 3D), `bladeball`, `heroarena`, `tsb` (The Strongest Battlegrounds), `fortinite`, `obby`, `obby2`, `fighter`, `bike`, `motox`, `motorbike` (Moto Duel), `tennis`, `pingpong`, `golf` and `catch` are plain HTML/JS games. Open `index.html` for a menu of all of them, or play online via GitHub Pages.

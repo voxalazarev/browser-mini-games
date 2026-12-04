@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blade Ball</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="game" width="960" height="600"></canvas>
+
+    <div id="menu" class="screen">
+      <div class="panel">
+        <h1>BLADE BALL</h1>
+        <p>A deadly ball homes in on one of you. You can't dodge it - <b>parry</b> it with your blade! Every parry sends it back faster, and walking while you parry <b>curves</b> the ball. Miss once and the round is lost.</p>
+        <div class="controls">
+          <b class="p1c">Player 1:</b> W/A/S/D move, <b>Space</b> parry, <b>E</b> ability<br>
+          <b class="p2c">Player 2:</b> Arrow keys move, <b>'</b> parry, <b>;</b> ability<br>
+          <b>Abilities:</b> you each get a random one (100 exist) that is re-rolled every 3 matches.<br>
+          <b>Swords:</b> 60 balanced swords (47 common + 13 legendary), each with a permanent power and its own blade skin. You never roll a sword: at the start and then every 10 rounds you <b>choose 1 of 3</b> offered swords (20% chance one is legendary). On those <b>special rounds</b> you also choose 1 of 10 abilities.<br>
+          <b>Skins:</b> every 25 rounds you can change your character and blade look (60 of each).
+        </div>
+        <button id="btnPlay">Play</button>
+        <button id="btnSkins">Change skins</button>
+        <div id="skinLock" class="note"></div>
+        <button id="btnReset" class="link">Reset progress</button>
+      </div>
+    </div>
+
+    <div id="skins" class="screen hidden">
+      <div class="panel wide">
+        <h2>Choose your skins</h2>
+        <p id="skinInfo" class="note"></p>
+        <div class="skinRow">
+          <div class="skinCol" id="skinCol0">
+            <h3 class="p1c">Player 1</h3>
+            <canvas id="prev0" width="200" height="200"></canvas>
+            <div class="pick"><button data-p="0" data-k="c" data-d="-1">&#9664;</button><span id="cname0"></span><button data-p="0" data-k="c" data-d="1">&#9654;</button></div>
+            <div class="pick"><button data-p="0" data-k="b" data-d="-1">&#9664;</button><span id="bname0"></span><button data-p="0" data-k="b" data-d="1">&#9654;</button></div>
+            <button class="rnd" data-p="0">Random</button>
+          </div>
+          <div class="skinCol" id="skinCol1">
+            <h3 class="p2c">Player 2</h3>
+            <canvas id="prev1" width="200" height="200"></canvas>
+            <div class="pick"><button data-p="1" data-k="c" data-d="-1">&#9664;</button><span id="cname1"></span><button data-p="1" data-k="c" data-d="1">&#9654;</button></div>
+            <div class="pick"><button data-p="1" data-k="b" data-d="-1">&#9664;</button><span id="bname1"></span><button data-p="1" data-k="b" data-d="1">&#9654;</button></div>
+            <button class="rnd" data-p="1">Random</button>
+          </div>
+        </div>
+        <button id="btnSkinOk">Confirm</button>
+      </div>
+    </div>
+
+    <div id="draft" class="screen hidden"></div>
+  </div>
+
+  <script src="skins.js"></script>
+  <script src="swords.js"></script>
+  <script src="abilities.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
